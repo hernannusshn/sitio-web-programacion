@@ -2,7 +2,7 @@
 
 /* Estados para enlaces, botones y tarjetas clicables en las cinco páginas */
 a, button {
-    transition: background-color v.$transicion, color v.$transicion, box-shadow v.$transicion;
+    transition: background-color v.$transicion, color v.$transicion, box-shadow v.$transicion, transform v.$transicion;
 }
 
 a:hover, .navbar-sitio .nav-link:hover {
@@ -30,4 +30,43 @@ a:focus, button:focus {
 a:active, button:active, .boton-sitio:active {
     color: v.$blanco-nombre;
     background-color: v.$activo;
+}
+
+/* Animación nativa: acompaña la interacción sin mover el layout. */
+.tarjeta {
+    transition: transform v.$transicion, box-shadow v.$transicion;
+
+    &:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 4px 10px rgba(23, 59, 94, 0.12);
+    }
+}
+
+.boton-sitio {
+    &:hover {
+        transform: translateY(-2px);
+    }
+
+    &:active {
+        transform: translateY(0);
+    }
+}
+
+/* Entrada discreta con Animate.css en las cinco páginas. */
+.titulo-principal.animate__animated {
+    --animate-duration: 0.65s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tarjeta, a, button {
+        transition: none;
+
+        &:hover, &:active {
+            transform: none;
+        }
+    }
+
+    .titulo-principal.animate__animated {
+        animation: none;
+    }
 }

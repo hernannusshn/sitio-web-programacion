@@ -23,7 +23,7 @@ body {
 .encabezado {
   background-color: #173b5e;
   color: white;
-  padding: 20px;
+  padding: 12px 8px;
 }
 
 /* Navbar de Bootstrap con la paleta del sitio */
@@ -32,7 +32,7 @@ body {
 }
 
 .marca {
-  font-size: 22px;
+  font-size: 18px;
   white-space: normal;
 }
 
@@ -64,22 +64,24 @@ body {
   grid-area: complementaria;
 }
 
+.seccion, .presentacion {
+  min-width: 0;
+  padding: 16px;
+}
+
 .presentacion {
   background-color: #dce8f2;
-  padding: 20px;
   border: 1px solid #a9bdce;
 }
 
 .titulo-principal {
   color: #173b5e;
-  font-size: 30px;
+  font-size: 26px;
   margin-bottom: 15px;
 }
 
 .seccion {
-  min-width: 0;
   background-color: white;
-  padding: 20px;
   border: 1px solid #cccccc;
 }
 
@@ -132,7 +134,7 @@ body {
 /* Escritorio: presentación arriba y dos columnas debajo */
 @media (min-width: 1024px) {
   .contenido {
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
     grid-template-areas: "presentacion presentacion" "principal complementaria";
   }
 }
@@ -161,6 +163,7 @@ body {
 
 .controles-galeria {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
   gap: 15px;
@@ -175,7 +178,7 @@ body {
 
 /* Estados para enlaces, botones y tarjetas clicables en las cinco páginas */
 a, button {
-  transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
+  transition: background-color 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s;
 }
 
 a:hover, .navbar-sitio .nav-link:hover {
@@ -203,6 +206,38 @@ a:active, button:active, .boton-sitio:active {
   background-color: #0c253d;
 }
 
+/* Animación nativa: acompaña la interacción sin mover el layout. */
+.tarjeta {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.tarjeta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(23, 59, 94, 0.12);
+}
+
+.boton-sitio:hover {
+  transform: translateY(-2px);
+}
+.boton-sitio:active {
+  transform: translateY(0);
+}
+
+/* Entrada discreta con Animate.css en las cinco páginas. */
+.titulo-principal.animate__animated {
+  --animate-duration: 0.65s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tarjeta, a, button {
+    transition: none;
+  }
+  .tarjeta:hover, .tarjeta:active, a:hover, a:active, button:hover, button:active {
+    transform: none;
+  }
+  .titulo-principal.animate__animated {
+    animation: none;
+  }
+}
 /* Acordeón con los colores del sitio */
 .accordion {
   --bs-accordion-color: #333333;
@@ -217,23 +252,24 @@ a:active, button:active, .boton-sitio:active {
   background-color: #dce8f2;
 }
 
-/* Evita desbordes con textos largos y menús en pantallas chicas */
+/* Base mobile: las columnas y sus textos pueden encogerse sin desbordar. */
 .contenido > *, .navbar-brand {
   min-width: 0;
   overflow-wrap: anywhere;
 }
 
-@media (max-width: 575px) {
+/* Tablet: más aire, conservando la lectura en una sola columna. */
+@media (min-width: 768px) {
   .encabezado {
-    padding: 12px 8px;
+    padding: 20px;
   }
   .marca {
-    font-size: 18px;
+    font-size: 22px;
   }
   .presentacion, .seccion {
-    padding: 16px;
+    padding: 20px;
   }
   .titulo-principal {
-    font-size: 26px;
+    font-size: 30px;
   }
 }

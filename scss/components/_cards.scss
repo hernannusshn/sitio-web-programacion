@@ -1,22 +1,26 @@
 @use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+// Placeholder compartido: @extend reúne las reglas de ambos paneles.
+%panel-contenido {
+    min-width: 0;
+    padding: v.$texto-base;
+}
 
 .presentacion {
-    background-color: v.$celeste;
-    padding: v.$espacio-grande;
-    border: v.$borde-ancho solid v.$borde-celeste;
+    @extend %panel-contenido;
+    @include m.panel(v.$celeste, v.$borde-celeste);
 }
 
 .titulo-principal {
     color: v.$primario;
-    font-size: v.$titulo;
+    font-size: v.$titulo-mobile;
     margin-bottom: v.$espacio-medio;
 }
 
 .seccion {
-    min-width: 0;
-    background-color: v.$blanco-nombre;
-    padding: v.$espacio-grande;
-    border: v.$borde-ancho solid v.$borde;
+    @extend %panel-contenido;
+    @include m.panel(v.$blanco-nombre, v.$borde);
 }
 
 .titulo-seccion {

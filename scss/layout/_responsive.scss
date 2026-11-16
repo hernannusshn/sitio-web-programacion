@@ -1,26 +1,28 @@
 @use "../utilities/variables" as v;
 @use "../utilities/mixins" as m;
 
-/* Evita desbordes con textos largos y menús en pantallas chicas */
+/* Base mobile: las columnas y sus textos pueden encogerse sin desbordar. */
 .contenido > *, .navbar-brand {
     min-width: 0;
     overflow-wrap: anywhere;
 }
 
-@include m.mobile {
+/* Tablet: más aire, conservando la lectura en una sola columna. */
+@include m.desde(v.$tablet) {
     .encabezado {
-        padding: v.$espacio-header v.$espacio-minimo;
+        padding: v.$espacio-grande;
     }
 
     .marca {
-        font-size: v.$marca-mobile;
+        font-size: v.$marca;
     }
 
     .presentacion, .seccion {
-        padding: v.$texto-base;
+        // Operador Sass: 16px + 4px = 20px.
+        padding: v.$texto-base + v.$espacio-minimo * 0.5;
     }
 
     .titulo-principal {
-        font-size: v.$titulo-mobile;
+        font-size: v.$titulo;
     }
 }
