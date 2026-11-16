@@ -60,7 +60,7 @@ El único punto de entrada es `scss/main.scss`. Cada módulo se carga con `@use`
 y declara sus propias dependencias; no se utiliza `@import`.
 
 - `utilities/_variables.scss`: colores, tipografía, espaciados y breakpoints.
-- `utilities/_mixins.scss`: media queries reutilizables para mobile y desktop.
+- `utilities/_mixins.scss`: paneles y media queries con parámetros para tablet y desktop.
 - `base/_base.scss`: reset y estilos globales.
 - `base/_tipografia.scss`: fuente y tamaño del texto.
 - `layout/_header.scss`, `_footer.scss`, `_nav.scss`: estructura del sitio.
@@ -89,13 +89,32 @@ Editar solamente los archivos `.scss`. No editar `styles/style.css`: es un
 resultado generado y debe subirse al repositorio para que GitHub Pages pueda
 servirlo sin instalar Sass. No subir `node_modules`.
 
-### Conservación del diseño
+## Entrega: animaciones y responsive
 
-Se mantuvieron el contenido HTML, las clases, Bootstrap por CDN, la navbar,
-los colores y las medidas. El único cambio en los cinco HTML es el nombre de
-la hoja propia enlazada: `styles.css` pasa a `style.css`, como pide la consigna.
-Se eliminó el CSS anterior. No se agregaron estilos inline.
+Se conserva el diseño y la arquitectura del módulo anterior, con Bootstrap
+5.3.8 por CDN en las cinco páginas.
 
-La compilación fue verificada y las declaraciones del resultado coinciden con
-el CSS de origen por selector y media query. No se realizó una prueba visual
-en navegador en esta entrega; revisar mobile y escritorio antes de entregar.
+- Animación con librería: Animate.css 4.1.1 (`animate__fadeIn`) en el título
+  principal de cada página. Se carga antes del CSS propio.
+- Animación nativa: transiciones y `translateY` en tarjetas y botones,
+  dentro de `components/_estados.scss`.
+- Accesibilidad: `prefers-reduced-motion` desactiva los efectos agregados.
+- Mixins con parámetros: `panel($fondo, $borde)` se aplica a presentación
+  y secciones; `desde($ancho)` genera las media queries.
+- `@extend`: presentación y secciones comparten `%panel-contenido`.
+- Operadores Sass: el padding de tablet se calcula con suma y multiplicación.
+- Mobile-first: una columna y medidas pequeñas sin media query.
+- Tablet (`min-width: 768px`): aumentan tipografía y espaciado.
+- Escritorio (`min-width: 1024px`): dos columnas con `minmax(0, ...)`.
+- Textos largos pueden partirse y los controles del carrusel permiten wrap.
+
+### Validación
+
+`npm ci` y `npm run build` completados. Las cinco páginas conservan las rutas
+relativas, la navbar y los componentes de Bootstrap. Se comprobó la existencia
+de los destinos locales y de las imágenes.
+
+La prueba automática en navegador no pudo ejecutarse porque Chromium está
+bloqueado por el entorno de ejecución. Antes de entregar, revisar cada página
+entre 375 y 1400 px, especialmente 768 y 1024 px, y probar menú, carrusel y
+acordeón. Verificar que no haya scroll horizontal ni textos cortados.
