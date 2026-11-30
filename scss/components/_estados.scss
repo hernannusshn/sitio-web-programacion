@@ -5,7 +5,16 @@ a, button {
     transition: background-color v.$transicion, color v.$transicion, box-shadow v.$transicion, transform v.$transicion;
 }
 
-a:hover, .navbar-sitio .nav-link:hover {
+a {
+    color: v.$primario;
+}
+
+a:hover {
+    color: v.$primario;
+    text-decoration: underline;
+}
+
+.navbar-sitio .nav-link:hover, .pie-pagina a:hover {
     color: v.$enlace-hover;
 }
 
@@ -68,5 +77,22 @@ a:active, button:active, .boton-sitio:active {
 
     .titulo-principal.animate__animated {
         animation: none;
+    }
+}
+
+/* Primer enlace del teclado: evita recorrer todo el menú en cada página. */
+.saltar-contenido {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 1100;
+    padding: 10px 15px;
+    color: v.$blanco;
+    background-color: v.$primario;
+    transform: translateY(-200%);
+
+    &:focus {
+        transform: translateY(0);
+        color: v.$blanco;
     }
 }

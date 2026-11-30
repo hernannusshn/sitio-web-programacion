@@ -118,3 +118,39 @@ La prueba automática en navegador no pudo ejecutarse porque Chromium está
 bloqueado por el entorno de ejecución. Antes de entregar, revisar cada página
 entre 375 y 1400 px, especialmente 768 y 1024 px, y probar menú, carrusel y
 acordeón. Verificar que no haya scroll horizontal ni textos cortados.
+
+## Entrega: SEO on-page y accesibilidad
+
+Se optimizaron las cinco páginas sobre la entrega de animaciones y responsive:
+
+- `title` y `meta description` únicos y acordes al contenido.
+- Palabras clave naturales en títulos, encabezados y presentación: desarrollo
+  web, formación, proyectos de HTML/C/Python, preguntas de programación y contacto.
+- Un solo `h1` por página y jerarquía de encabezados sin saltos. Los títulos
+  de las tarjetas dentro de la galería pasan a `h4`, debajo del `h3` de galería.
+- Galerías agrupadas con `section` y nombre accesible. Se mantienen los `div`
+  que Bootstrap necesita para navbar, carrusel y acordeón.
+- Todas las imágenes tienen `alt` descriptivo. Los archivos existentes tienen
+  nombres relacionados con su contenido (`html.svg`, `css.svg`, `bootstrap.svg`,
+  `escritorio.jpg`, `codigo.jpg`); no hay imágenes con nombres tipo IMG_2043.
+- Enlace «Saltar al contenido principal», visible al recibir foco del teclado.
+- Enlaces reales al perfil de GitHub; se quitaron destinos genéricos de redes.
+- Enlaces azul oscuro sobre fondos claros y navegación blanca sobre azul.
+  El amarillo queda reservado a fondos oscuros.
+- No se añade `meta keywords`, conforme a la consigna.
+
+### Verificaciones de esta entrega
+
+Compilación Sass correcta. Validación estática de los cinco HTML: cierre y
+anidación de etiquetas, IDs únicos, una descripción, un H1, jerarquía de
+encabezados, alt no vacío y rutas locales y anclas existentes.
+
+Contraste calculado mediante luminancia relativa: texto gris sobre blanco
+12,63:1; azul sobre celeste 9,25:1; azul sobre tarjeta hover 8,01:1; blanco
+sobre azul 11,52:1; amarillo sobre azul 7,99:1; blanco sobre botón hover
+6,96:1. Todas estas combinaciones superan 4,5:1 para texto normal.
+
+Chromium sigue bloqueado en el entorno; no se afirma una auditoría visual
+ni completa con lector de pantalla. Conviene realizar esa revisión final
+manualmente. Los estilos propios continúan en los partials SCSS y el CSS
+compilado se incluye para GitHub Pages.

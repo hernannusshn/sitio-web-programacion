@@ -3,6 +3,9 @@
 /* Navbar de Bootstrap con la paleta del sitio */
 .navbar-sitio {
     background-color: v.$primario;
+    --bs-navbar-color: #{v.$blanco};
+    --bs-navbar-hover-color: #{v.$enlace-hover};
+    --bs-navbar-active-color: #{v.$enlace-hover};
 }
 
 .marca {
