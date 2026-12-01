@@ -5,10 +5,10 @@ Portafolio personal de Hernán. Proyecto de práctica de desarrollo web.
 ## Enlaces
 
 - Repositorio: https://github.com/hernannusshn/sitio-web-programacion
-- Dirección prevista para GitHub Pages: https://hernannusshn.github.io/sitio-web-programacion/
+- Sitio publicado en Vercel: https://sitio-web-programacion.vercel.app/
 
-La dirección del sitio debe confirmarse en Settings → Pages después de activar
-la publicación. Si el nombre del repositorio cambia, actualizar ambos enlaces.
+El sitio de la entrega final se publica en Vercel. Si cambia el dominio,
+actualizar este enlace.
 
 ## Páginas
 
@@ -169,5 +169,8 @@ animaciones, SEO y accesibilidad de las entregas anteriores.
 - Build: `npm ci` y `npm run build`. El resultado publicable queda en `public/`.
 - `vercel.json` configura el comando de compilación y la carpeta de salida.
 
-El despliegue en Vercel está pendiente de conectar la cuenta. La URL definitiva
-se agregará aquí después de publicar y verificar el sitio.
+Sitio desplegado en Vercel: https://sitio-web-programacion.vercel.app/
+
+El despliegue se realiza desde los archivos del proyecto. La conexión automática
+entre GitHub y Vercel todavía no está configurada; los cambios del repositorio
+requieren un nuevo despliegue para verse en producción.
