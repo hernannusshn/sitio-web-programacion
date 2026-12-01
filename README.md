@@ -32,7 +32,7 @@ Se conserva la paleta azul, celeste y gris, con estados hover, focus y active.
 - `styles/style.css`: único CSS propio, generado por Sass.
 - `scss/`: código fuente de los estilos, organizado en partials.
 - `package.json` y `package-lock.json`: comandos y versión del compilador.
-- `images/`: ilustraciones y fotografías locales.
+- `assets/images/`: ilustraciones y fotografías locales.
 
 ## Uso local
 
@@ -137,7 +137,7 @@ Se optimizaron las cinco páginas sobre la entrega de animaciones y responsive:
 - Enlaces reales al perfil de GitHub; se quitaron destinos genéricos de redes.
 - Enlaces azul oscuro sobre fondos claros y navegación blanca sobre azul.
   El amarillo queda reservado a fondos oscuros.
-- No se añade `meta keywords`, conforme a la consigna.
+- La entrega SEO no requería `meta keywords`; la entrega final sí las exige y ahora están incluidas en los cinco HTML.
 
 ### Verificaciones de esta entrega
 
@@ -154,3 +154,20 @@ Chromium sigue bloqueado en el entorno; no se afirma una auditoría visual
 ni completa con lector de pantalla. Conviene realizar esa revisión final
 manualmente. Los estilos propios continúan en los partials SCSS y el CSS
 compilado se incluye para GitHub Pages.
+
+
+## Proyecto final
+
+Se conserva el portafolio de cinco páginas con la arquitectura SCSS, Bootstrap,
+animaciones, SEO y accesibilidad de las entregas anteriores.
+
+- `index.html` en la raíz y cuatro HTML en `pages/`.
+- Multimedia en `assets/images/`, con rutas relativas actualizadas.
+- Cinco títulos, descripciones y etiquetas `meta keywords` diferentes.
+- `scss/main.scss` contiene exclusivamente instrucciones `@use`.
+- Estilos fuente en `scss/` y resultado compilado en `styles/style.css`.
+- Build: `npm ci` y `npm run build`. El resultado publicable queda en `public/`.
+- `vercel.json` configura el comando de compilación y la carpeta de salida.
+
+El despliegue en Vercel está pendiente de conectar la cuenta. La URL definitiva
+se agregará aquí después de publicar y verificar el sitio.

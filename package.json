@@ -4,7 +4,7 @@
   "private": true,
   "description": "Portafolio personal con arquitectura SCSS",
   "scripts": {
-    "build": "sass --no-source-map scss/main.scss styles/style.css",
+    "build": "sass --no-source-map scss/main.scss styles/style.css && node scripts/build-site.mjs",
     "watch": "sass --watch --no-source-map scss/main.scss:styles/style.css"
   },
   "devDependencies": {
