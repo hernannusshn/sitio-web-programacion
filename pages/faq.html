@@ -13,17 +13,16 @@
 </head>
 
 <body>
-    <a class="saltar-contenido" href="#contenido-principal">Saltar al contenido principal</a>
 
-    <header class="encabezado">
-        <nav class="navbar navbar-expand-lg navbar-sitio" data-bs-theme="dark" aria-label="Navegación principal">
+    <header>
+        <nav class="navbar navbar-expand-lg navegacion" data-bs-theme="dark" aria-label="Navegación principal">
             <div class="container-fluid">
-                <a class="navbar-brand marca" href="../index.html">HN Programación</a>
+                <a class="navbar-brand nombre-sitio" href="../index.html">HN Programación</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar menú">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="menuPrincipal">
-                    <ul class="navbar-nav ms-auto menu-bootstrap">
+                    <ul class="navbar-nav ms-auto enlaces-menu">
                         <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
                         <li class="nav-item"><a class="nav-link" href="sobre-mi.html">Sobre mí</a></li>
                         <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
@@ -35,10 +34,10 @@
         </nav>
     </header>
 
-    <main id="contenido-principal" class="contenido" tabindex="-1">
+    <main id="contenido-principal" tabindex="-1">
 
         <section class="presentacion">
-            <h1 class="titulo-principal animate__animated animate__fadeIn">Preguntas frecuentes sobre mi aprendizaje de programación</h1>
+            <h1 class="animate__animated animate__fadeIn">Preguntas frecuentes sobre mi aprendizaje de programación</h1>
 
             <p>
                 Algunas preguntas relacionadas con este sitio
@@ -46,13 +45,13 @@
             </p>
         </section>
 
-        <section class="seccion seccion-principal">
-            <h2 class="titulo-seccion">Estudios, lenguajes y objetivos</h2>
+        <section class="seccion-principal">
+            <h2>Estudios, lenguajes y objetivos</h2>
 
-            <div class="accordion" id="preguntasFrecuentes">
+            <div class="accordion preguntas" id="preguntasFrecuentes">
                 <div class="accordion-item">
                     <h3 class="accordion-header">
-                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta1" aria-expanded="true" aria-controls="respuesta1">
+                        <button class="accordion-button pregunta-boton" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta1" aria-expanded="true" aria-controls="respuesta1">
                             ¿Qué estoy estudiando?
                         </button>
                     </h3>
@@ -64,7 +63,7 @@
                 </div>
                 <div class="accordion-item">
                     <h3 class="accordion-header">
-                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta2" aria-expanded="false" aria-controls="respuesta2">
+                        <button class="accordion-button pregunta-boton collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta2" aria-expanded="false" aria-controls="respuesta2">
                             ¿Qué lenguajes estoy aprendiendo?
                         </button>
                     </h3>
@@ -76,7 +75,7 @@
                 </div>
                 <div class="accordion-item">
                     <h3 class="accordion-header">
-                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta3" aria-expanded="false" aria-controls="respuesta3">
+                        <button class="accordion-button pregunta-boton collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta3" aria-expanded="false" aria-controls="respuesta3">
                             ¿Cuál es mi objetivo?
                         </button>
                     </h3>
@@ -87,10 +86,18 @@
                     </div>
                 </div>
             </div>
+            <article class="tarjeta">
+                <h3>¿Cómo está construido el portafolio?</h3>
+                <p>Las páginas están escritas en HTML y los estilos se organizan en SCSS. Bootstrap aporta el menú, el carrusel y el acordeón. Los colores y la distribución se trabajan desde los estilos propios.</p>
+            </article>
+            <article class="tarjeta">
+                <h3>¿Los ejercicios son trabajos profesionales?</h3>
+                <p>Son prácticas de aprendizaje. El objetivo es mostrar cómo voy incorporando herramientas y mejorando la estructura del sitio a partir de las devoluciones del curso.</p>
+            </article>
         </section>
 
-        <section class="seccion seccion-complementaria">
-            <h2 class="titulo-seccion">Temas de programación y desarrollo web</h2>
+        <section class="seccion-complementaria">
+            <h2>Temas de programación y desarrollo web</h2>
 
             <ul class="lista-destacada">
                 <li>Programación</li>
@@ -103,7 +110,7 @@
 
     </main>
 
-    <footer class="pie-pagina">
+    <footer>
         <p>&copy; 2026 HN Programación</p>
 
         <p>

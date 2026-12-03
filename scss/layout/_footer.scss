@@ -1,15 +1,9 @@
 @use "../utilities/variables" as v;
-
-/* Pie de página */
-.pie-pagina {
+footer {
     background-color: v.$primario;
-    color: v.$blanco-nombre;
-    padding: v.$espacio-grande;
+    color: v.$blanco;
+    padding: 1.5rem 4%;
     text-align: center;
-}
-
-.pie-pagina {
-    a {
-        color: v.$blanco-nombre;
-    }
+    a { color: v.$blanco; &:hover { color: v.$enlace-hover; } }
+    p:last-child { margin-bottom: 0; }
 }

@@ -1,0 +1,6 @@
+@use "variables" as v;
+%panel {
+    padding: v.$espacio-grande;
+    border: 1px solid v.$borde;
+    background-color: v.$blanco;
+}

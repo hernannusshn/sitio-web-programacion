@@ -1,98 +1,12 @@
 @use "../utilities/variables" as v;
-
-/* Estados para enlaces, botones y tarjetas clicables en las cinco páginas */
-a, button {
-    transition: background-color v.$transicion, color v.$transicion, box-shadow v.$transicion, transform v.$transicion;
-}
-
-a {
-    color: v.$primario;
-}
-
-a:hover {
-    color: v.$primario;
-    text-decoration: underline;
-}
-
-.navbar-sitio .nav-link:hover, .pie-pagina a:hover {
-    color: v.$enlace-hover;
-}
-
-.tarjeta-galeria {
-    &:hover {
-        color: v.$primario;
-        background-color: v.$tarjeta-hover;
-    }
-}
-
-button:hover, .boton-sitio:hover {
-    color: v.$blanco-nombre;
-    background-color: v.$boton-hover;
-}
-
-a:focus, button:focus {
-    outline: v.$anillo-foco solid v.$foco;
-    outline-offset: v.$anillo-foco;
-    box-shadow: 0 0 0 v.$anillo-foco v.$blanco;
-}
-
-a:active, button:active, .boton-sitio:active {
-    color: v.$blanco-nombre;
-    background-color: v.$activo;
-}
-
-/* Animación nativa: acompaña la interacción sin mover el layout. */
+a { transition: color 0.2s; }
+a:hover { text-decoration: underline; }
 .tarjeta {
-    transition: transform v.$transicion, box-shadow v.$transicion;
-
-    &:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 4px 10px rgba(23, 59, 94, 0.12);
-    }
+    transition: transform 0.2s;
+    &:hover { transform: translateY(-2px); }
 }
-
-.boton-sitio {
-    &:hover {
-        transform: translateY(-2px);
-    }
-
-    &:active {
-        transform: translateY(0);
-    }
-}
-
-/* Entrada discreta con Animate.css en las cinco páginas. */
-.titulo-principal.animate__animated {
-    --animate-duration: 0.65s;
-}
-
+h1 { --animate-duration: 0.65s; }
 @media (prefers-reduced-motion: reduce) {
-    .tarjeta, a, button {
-        transition: none;
-
-        &:hover, &:active {
-            transform: none;
-        }
-    }
-
-    .titulo-principal.animate__animated {
-        animation: none;
-    }
-}
-
-/* Primer enlace del teclado: evita recorrer todo el menú en cada página. */
-.saltar-contenido {
-    position: absolute;
-    top: 8px;
-    left: 8px;
-    z-index: 1100;
-    padding: 10px 15px;
-    color: v.$blanco;
-    background-color: v.$primario;
-    transform: translateY(-200%);
-
-    &:focus {
-        transform: translateY(0);
-        color: v.$blanco;
-    }
+    .tarjeta, .boton-sitio { transition: none; &:hover { transform: none; } }
+    h1 { animation: none; }
 }

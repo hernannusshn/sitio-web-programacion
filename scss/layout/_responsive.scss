@@ -1,28 +1,20 @@
 @use "../utilities/variables" as v;
 @use "../utilities/mixins" as m;
-
-/* Base mobile: las columnas y sus textos pueden encogerse sin desbordar. */
-.contenido > *, .navbar-brand {
-    min-width: 0;
-    overflow-wrap: anywhere;
-}
-
-/* Tablet: más aire, conservando la lectura en una sola columna. */
+// Tablet: ajustar cada componente sin comprimir el contenido en columnas.
 @include m.desde(v.$tablet) {
-    .encabezado {
-        padding: v.$espacio-grande;
-    }
-
-    .marca {
-        font-size: v.$marca;
-    }
-
-    .presentacion, .seccion {
-        // Operador Sass: 16px + 4px = 20px.
-        padding: v.$texto-base + v.$espacio-minimo * 0.5;
-    }
-
-    .titulo-principal {
-        font-size: v.$titulo;
-    }
+    h1 { font-size: 2rem; }
+    .nombre-sitio { font-size: 1.375rem; }
+    .presentacion, .seccion-principal, .seccion-complementaria { padding: 1.75rem; }
+    .campo { margin-bottom: 1.5rem; }
+    .boton-sitio { padding: 0.75rem 1.25rem; }
+}
+// Escritorio: limitar la longitud de lectura, conservando espacio para cada bloque.
+@include m.desde(v.$escritorio) {
+    main { width: 88%; }
+    .presentacion { padding: 2rem; }
+    .seccion-principal, .seccion-complementaria { padding: 2rem; }
+    .seccion-principal > p, .tarjeta p, .seccion-complementaria > p { max-width: 75ch; }
+    .galeria { max-width: 46rem; }
+    .enlaces-menu { gap: 1rem; }
+    form { max-width: 46rem; }
 }

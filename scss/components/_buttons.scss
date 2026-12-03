@@ -1,7 +1,11 @@
 @use "../utilities/variables" as v;
-
 .boton-sitio {
+    padding: 0.65rem 1rem;
+    border: 1px solid v.$primario;
+    border-radius: 0.25rem;
     background-color: v.$primario;
-    color: v.$blanco-nombre;
-    border: v.$borde-ancho solid v.$primario;
+    color: v.$blanco;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+    &:hover { background-color: v.$boton-hover; transform: translateY(-2px); }
 }

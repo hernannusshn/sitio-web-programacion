@@ -1,33 +1,11 @@
 @use "../utilities/variables" as v;
-
-/* Galería: conserva el layout propio del contenido */
-.galeria {
-    margin-top: v.$espacio-grande;
-}
-
-.galeria h3, .galeria h4 {
-    margin-bottom: v.$espacio-medio;
-}
-
+.galeria { margin-top: 1.5rem; }
 .tarjeta-galeria {
     color: v.$primario;
     background-color: v.$celeste;
-    border: v.$borde-ancho solid v.$borde-celeste;
+    border: 1px solid v.$borde-celeste;
     text-decoration: none;
+    img { aspect-ratio: 5 / 3; object-fit: cover; }
+    &:hover { color: v.$primario; background-color: v.$tarjeta-hover; }
 }
-
-.tarjeta-galeria img {
-    width: v.$ancho-completo;
-    height: auto;
-    aspect-ratio: v.$proporcion-imagen;
-    object-fit: cover;
-}
-
-.controles-galeria {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: v.$espacio-medio;
-    margin-top: v.$espacio-medio;
-}
+.controles-galeria { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }

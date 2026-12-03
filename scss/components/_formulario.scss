@@ -1,0 +1,17 @@
+@use "../utilities/variables" as v;
+form { max-width: 42rem; }
+.campo {
+    margin-bottom: 1.25rem;
+    label { display: block; font-weight: bold; margin-bottom: 0.4rem; }
+    input, select, textarea {
+        width: 100%;
+        max-width: 100%;
+        padding: 0.7rem;
+        font: inherit;
+        color: v.$texto;
+        background-color: v.$blanco;
+        border: 1px solid #666;
+        border-radius: 0.25rem;
+    }
+    textarea { resize: vertical; }
+}

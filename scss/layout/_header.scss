@@ -1,9 +1,2 @@
 @use "../utilities/variables" as v;
-
-/* Encabezado y menú */
-.encabezado {
-    background-color: v.$primario;
-    color: v.$blanco-nombre;
-    padding: v.$espacio-header v.$espacio-minimo;
-
-}
+header { background-color: v.$primario; padding: 0.75rem 0; }

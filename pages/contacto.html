@@ -13,17 +13,16 @@
 </head>
 
 <body>
-    <a class="saltar-contenido" href="#contenido-principal">Saltar al contenido principal</a>
 
-    <header class="encabezado">
-        <nav class="navbar navbar-expand-lg navbar-sitio" data-bs-theme="dark" aria-label="Navegación principal">
+    <header>
+        <nav class="navbar navbar-expand-lg navegacion" data-bs-theme="dark" aria-label="Navegación principal">
             <div class="container-fluid">
-                <a class="navbar-brand marca" href="../index.html">HN Programación</a>
+                <a class="navbar-brand nombre-sitio" href="../index.html">HN Programación</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar menú">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="menuPrincipal">
-                    <ul class="navbar-nav ms-auto menu-bootstrap">
+                    <ul class="navbar-nav ms-auto enlaces-menu">
                         <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
                         <li class="nav-item"><a class="nav-link" href="sobre-mi.html">Sobre mí</a></li>
                         <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
@@ -35,10 +34,10 @@
         </nav>
     </header>
 
-    <main id="contenido-principal" class="contenido" tabindex="-1">
+    <main id="contenido-principal" tabindex="-1">
 
         <section class="presentacion">
-            <h1 class="titulo-principal animate__animated animate__fadeIn">Contacto con Hernán para proyectos web</h1>
+            <h1 class="animate__animated animate__fadeIn">Contacto con Hernán para proyectos web</h1>
 
             <p>
                 Si querés comunicarte conmigo podés hacerlo
@@ -46,21 +45,41 @@
             </p>
         </section>
 
-        <section class="seccion seccion-principal">
-            <h2 class="titulo-seccion">Mi perfil de GitHub</h2>
-
-            <article class="tarjeta">
-                <h3>Contacto a través de GitHub</h3>
-
-                <ul class="lista-destacada">
-                    <li><a href="https://github.com/hernannusshn">Ver el perfil de Hernán en GitHub</a></li>
-                </ul>
-            </article>
+        <section class="seccion-principal">
+            <h2>Formulario de contacto</h2>
+            <p>Podés preparar una consulta sobre el portafolio, compartir una idea o contarme qué estás aprendiendo.</p>
+            <p id="aviso-formulario">Este formulario es una práctica del curso: valida los campos en el navegador, pero no envía ni guarda mensajes. Para consultar el proyecto, visitá mi perfil de GitHub.</p>
+            <form action="contacto.html" method="get" aria-describedby="aviso-formulario">
+                <div class="campo">
+                    <label for="nombre">Nombre completo</label>
+                    <input id="nombre" type="text" autocomplete="name" required minlength="2" maxlength="80">
+                </div>
+                <div class="campo">
+                    <label for="email">Correo electrónico</label>
+                    <input id="email" type="email" autocomplete="email" required maxlength="120">
+                </div>
+                <div class="campo">
+                    <label for="asunto">Motivo de la consulta</label>
+                    <select id="asunto" required>
+                        <option value="">Elegí un motivo</option>
+                        <option>Consulta sobre el portafolio</option>
+                        <option>Intercambio de conocimientos</option>
+                        <option>Propuesta de colaboración</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" rows="6" required minlength="10" maxlength="2000"></textarea>
+                </div>
+                <button class="boton-sitio" type="submit">Validar formulario de práctica</button>
+            </form>
         </section>
 
-        <section class="seccion seccion-complementaria">
-            <h2 class="titulo-seccion">Consultas y colaboraciones en programación</h2>
+        <section class="seccion-complementaria">
+            <h2>Consultas y colaboraciones en programación</h2>
 
+            <p>Me interesa intercambiar experiencias con otras personas que están aprendiendo. Para conversar sobre un ejercicio, es útil indicar la herramienta utilizada y explicar qué resultado querés conseguir.</p>
+            <p><a href="https://github.com/hernannusshn">Visitar el perfil de Hernán en GitHub</a></p>
             <ul class="lista-destacada">
                 <li>Consultas sobre proyectos</li>
                 <li>Intercambio de conocimientos</li>
@@ -71,7 +90,7 @@
 
     </main>
 
-    <footer class="pie-pagina">
+    <footer>
         <p>&copy; 2026 HN Programación</p>
 
         <p>

@@ -13,17 +13,16 @@
 </head>
 
 <body>
-    <a class="saltar-contenido" href="#contenido-principal">Saltar al contenido principal</a>
 
-    <header class="encabezado">
-        <nav class="navbar navbar-expand-lg navbar-sitio" data-bs-theme="dark" aria-label="Navegación principal">
+    <header>
+        <nav class="navbar navbar-expand-lg navegacion" data-bs-theme="dark" aria-label="Navegación principal">
             <div class="container-fluid">
-                <a class="navbar-brand marca" href="../index.html">HN Programación</a>
+                <a class="navbar-brand nombre-sitio" href="../index.html">HN Programación</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar menú">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="menuPrincipal">
-                    <ul class="navbar-nav ms-auto menu-bootstrap">
+                    <ul class="navbar-nav ms-auto enlaces-menu">
                         <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
                         <li class="nav-item"><a class="nav-link active" href="sobre-mi.html" aria-current="page">Sobre mí</a></li>
                         <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
@@ -35,10 +34,10 @@
         </nav>
     </header>
 
-    <main id="contenido-principal" class="contenido" tabindex="-1">
+    <main id="contenido-principal" tabindex="-1">
 
         <section class="presentacion">
-            <h1 class="titulo-principal animate__animated animate__fadeIn">Sobre Hernán: formación en desarrollo web</h1>
+            <h1 class="animate__animated animate__fadeIn">Sobre Hernán: formación en desarrollo web</h1>
 
             <p>
                 Mi nombre es Hernán y me interesa el mundo de la programación,
@@ -46,8 +45,8 @@
             </p>
         </section>
 
-        <section class="seccion seccion-principal">
-            <h2 class="titulo-seccion">Mi formación en programación</h2>
+        <section class="seccion-principal">
+            <h2>Mi formación en programación</h2>
 
             <article class="tarjeta">
                 <h3>Estudios</h3>
@@ -67,8 +66,8 @@
                             <a class="card tarjeta-galeria" href="proyectos.html">
                                 <img src="../assets/images/html.svg" class="card-img-top" alt="Ejemplo de HTML con las etiquetas header, main y footer">
                                 <div class="card-body">
-                                    <h4 class="card-title">Estructura con HTML</h4>
-                                    <p class="card-text">Las etiquetas organizan el contenido. Ver proyectos.</p>
+                                    <h4>Estructura con HTML</h4>
+                                    <p>Las etiquetas organizan el contenido. Ver proyectos.</p>
                                 </div>
                             </a>
                         </div>
@@ -76,8 +75,8 @@
                             <a class="card tarjeta-galeria" href="proyectos.html">
                                 <img src="../assets/images/css.svg" class="card-img-top" alt="Reglas CSS para organizar contenido con Grid y espaciado">
                                 <div class="card-body">
-                                    <h4 class="card-title">Diseño con CSS</h4>
-                                    <p class="card-text">Grid y Flexbox distribuyen las secciones. Ver proyectos.</p>
+                                    <h4>Diseño con CSS</h4>
+                                    <p>Grid y Flexbox distribuyen las secciones. Ver proyectos.</p>
                                 </div>
                             </a>
                         </div>
@@ -85,8 +84,8 @@
                             <a class="card tarjeta-galeria" href="proyectos.html">
                                 <img src="../assets/images/bootstrap.svg" class="card-img-top" alt="Componentes Bootstrap: menú responsive, carrusel e interfaces reutilizables">
                                 <div class="card-body">
-                                    <h4 class="card-title">Componentes de Bootstrap</h4>
-                                    <p class="card-text">El sitio incorpora navegación y galería. Ver proyectos.</p>
+                                    <h4>Componentes de Bootstrap</h4>
+                                    <p>El sitio incorpora navegación y galería. Ver proyectos.</p>
                                 </div>
                             </a>
                         </div>
@@ -97,10 +96,19 @@
                     </div>
                 </div>
             </section>
+            <article class="tarjeta">
+                <h3>Cómo estudio desarrollo web</h3>
+                <p>Aprendo creando páginas pequeñas, revisando ejemplos y probando cambios en el navegador. Me interesa entender para qué sirve cada etiqueta y cómo se relaciona con los estilos.</p>
+                <p>En el curso practico HTML semántico, Flexbox, Grid, Bootstrap y SCSS. También utilizo Git para guardar los avances y volver a versiones anteriores cuando necesito revisar una decisión.</p>
+            </article>
+            <article class="tarjeta">
+                <h3>Qué quiero seguir mejorando</h3>
+                <p>Mi próximo objetivo es crear interfaces más claras y cómodas de usar. Por eso presto atención a los formularios, los textos, el contraste y la adaptación del contenido al celular.</p>
+            </article>
         </section>
 
-        <section class="seccion seccion-complementaria">
-            <h2 class="titulo-seccion">Mis intereses en desarrollo y tecnología</h2>
+        <section class="seccion-complementaria">
+            <h2>Mis intereses en desarrollo y tecnología</h2>
 
             <ul class="lista-destacada">
                 <li>Programación</li>
@@ -113,7 +121,7 @@
 
     </main>
 
-    <footer class="pie-pagina">
+    <footer>
         <p>&copy; 2026 HN Programación</p>
 
         <p>

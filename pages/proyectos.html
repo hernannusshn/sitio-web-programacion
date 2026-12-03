@@ -13,17 +13,16 @@
 </head>
 
 <body>
-    <a class="saltar-contenido" href="#contenido-principal">Saltar al contenido principal</a>
 
-    <header class="encabezado">
-        <nav class="navbar navbar-expand-lg navbar-sitio" data-bs-theme="dark" aria-label="Navegación principal">
+    <header>
+        <nav class="navbar navbar-expand-lg navegacion" data-bs-theme="dark" aria-label="Navegación principal">
             <div class="container-fluid">
-                <a class="navbar-brand marca" href="../index.html">HN Programación</a>
+                <a class="navbar-brand nombre-sitio" href="../index.html">HN Programación</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar menú">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="menuPrincipal">
-                    <ul class="navbar-nav ms-auto menu-bootstrap">
+                    <ul class="navbar-nav ms-auto enlaces-menu">
                         <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
                         <li class="nav-item"><a class="nav-link" href="sobre-mi.html">Sobre mí</a></li>
                         <li class="nav-item"><a class="nav-link active" href="proyectos.html" aria-current="page">Proyectos</a></li>
@@ -35,10 +34,10 @@
         </nav>
     </header>
 
-    <main id="contenido-principal" class="contenido" tabindex="-1">
+    <main id="contenido-principal" tabindex="-1">
 
         <section class="presentacion">
-            <h1 class="titulo-principal animate__animated animate__fadeIn">Proyectos de programación de Hernán</h1>
+            <h1 class="animate__animated animate__fadeIn">Proyectos de programación de Hernán</h1>
 
             <p>
                 En esta sección voy a compartir algunos de los proyectos
@@ -46,8 +45,8 @@
             </p>
         </section>
 
-        <section class="seccion seccion-principal">
-            <h2 class="titulo-seccion">Prácticas con HTML, C y Python</h2>
+        <section class="seccion-principal">
+            <h2>Prácticas con HTML, C y Python</h2>
 
             <article class="tarjeta">
                 <h3>Mi primer sitio web</h3>
@@ -75,10 +74,16 @@
                     algoritmos y resolución de problemas.
                 </p>
             </article>
+            <article class="tarjeta">
+                <h3>Evolución de este portafolio</h3>
+                <p>El proyecto comenzó con cinco páginas enlazadas entre sí. Después incorporé estilos propios, una navegación responsive y una galería de tecnologías.</p>
+                <p>La siguiente etapa fue repartir los estilos en partials de SCSS, reutilizar reglas con mixins y mejorar los títulos y las descripciones de cada página.</p>
+                <p><a href="https://github.com/hernannusshn/sitio-web-programacion">Consultar el código y los avances del portafolio</a></p>
+            </article>
         </section>
 
-        <section class="seccion seccion-complementaria">
-            <h2 class="titulo-seccion">Herramientas para desarrollar mis proyectos</h2>
+        <section class="seccion-complementaria">
+            <h2>Herramientas para desarrollar mis proyectos</h2>
 
             <ul class="lista-destacada">
                 <li>Visual Studio Code</li>
@@ -89,7 +94,7 @@
 
     </main>
 
-    <footer class="pie-pagina">
+    <footer>
         <p>&copy; 2026 HN Programación</p>
 
         <p>
